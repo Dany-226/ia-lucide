@@ -293,6 +293,12 @@ contact incluses, priorité 0.3).
 - Nouveau poste : JSON généré par `import-oit.py`, tâches validées par Daniel, puis `"publie": true` ;
   `check-metiers` avec `CF_PAGES_BRANCH=main` avant de pousser.
 
+## Suivi éditorial (revérifications périodiques)
+- `ia-avocat-secret-professionnel-donnees-clients` : tableau des conditions éditeurs (OpenAI, Anthropic,
+  Google, Mistral) à revérifier chaque trimestre sur les pages officielles. Relevé initial : 29/11/2026.
+  Prochaine vérification : fin février 2027. Mettre à jour la date du relevé dans l'article et le champ
+  `updated`.
+
 ## Conventions
 - Zéro border-radius sur boutons et cards
 - generateMetadata() sur chaque nouvelle page
