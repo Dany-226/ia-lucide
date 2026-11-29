@@ -25,6 +25,28 @@ const CATEGORY_MAP = {
 // dur sur /metiers/ — un article n'entre ici que si son contenu affiche
 // réellement une section FAQ correspondante.
 const ARTICLE_FAQS: Record<string, { q: string; a: string }[]> = {
+  'ia-avocat-secret-professionnel-donnees-clients': [
+    {
+      q: "Un avocat a-t-il le droit d'utiliser ChatGPT ?",
+      a: "Oui. Aucune règle déontologique n'interdit l'IA en soi. Le CNB encadre son usage dans un guide de 2026 centré sur le secret professionnel, le RGPD et la vérification des productions. Pour des dossiers clients, une offre professionnelle avec contrat de sous-traitance est le minimum.",
+    },
+    {
+      q: "Désactiver l'entraînement suffit-il pour respecter le secret professionnel ?",
+      a: "Non. Une offre grand public avec l'entraînement désactivé conserve les données un certain temps, peut prévoir une relecture humaine et ne comporte pas de contrat de sous-traitance. Chez plusieurs éditeurs, un simple retour sur une réponse peut aussi faire entrer la conversation dans l'entraînement.",
+    },
+    {
+      q: "Une AIPD est-elle obligatoire pour utiliser l'IA en cabinet ?",
+      a: "Pas systématiquement. Elle est requise si le traitement remplit au moins deux des neuf critères européens, par exemple données sensibles et usage innovant. Un cabinet qui déploie un outil sur des dossiers de famille ou de santé sera très probablement concerné.",
+    },
+    {
+      q: "Un outil d'IA français protège-t-il mieux les données ?",
+      a: "Pas forcément. Un éditeur sans implantation américaine échappe en principe au Cloud Act, mais ses offres individuelles peuvent entraîner leurs modèles sur vos échanges par défaut, comme chez Mistral, dont le contrat de sous-traitance autorise l'entraînement tant que le client ne l'a pas refusé. Le niveau de l'offre (personnelle ou professionnelle) compte davantage que la nationalité de l'éditeur.",
+    },
+    {
+      q: "Anonymiser un dossier avant de l'envoyer à une IA suffit-il ?",
+      a: "Rarement. Retirer les noms est une pseudonymisation : les faits du dossier permettent souvent d'identifier les personnes. Une vraie anonymisation est difficile sur un dossier contentieux. Les pièces les plus sensibles ne devraient pas être confiées à un outil, même pseudonymisées.",
+    },
+  ],
   'kpmg-projet-exponential-audit-agents-ia': [
     {
       q: "Qu'est-ce que le projet Exponential de KPMG ?",
