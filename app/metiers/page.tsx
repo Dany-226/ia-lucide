@@ -308,7 +308,7 @@ const ETUDES = [
 
 const FAQ = [
   {
-    q: "Quels métiers sont les plus exposés à l'IA ?",
+    q: "Quels métiers sont menacés par l'IA ?",
     a: "Dans les données de l'OIT, les postes administratifs et d'exécution : employé administratif, aide-comptable, assistant RH, ainsi que l'analyste financier et le développeur web, tous en gradient 4 (exposition élevée et homogène). France Travail cite de son côté les secrétaires administratifs, les aides-comptables et les assistants juridiques. Dans un même domaine, le niveau de poste change beaucoup le résultat : l'aide-comptable est plus exposé que l'expert-comptable. Exposé ne veut pas dire supprimé : c'est d'abord la composition du travail qui change.",
   },
   {
@@ -434,13 +434,13 @@ export default function MetiersPage() {
         {/* Header */}
         <header className="mb-16 md:mb-20 max-w-2xl">
           <span className="font-mono text-xs font-bold tracking-[0.3em] uppercase text-[#8a6a1c] block mb-4">
-            Analyse par métier
+            Votre métier face à l&apos;IA
           </span>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-[#1c1c17] leading-[1.05] mb-6" style={{ letterSpacing: '-0.02em' }}>
-            Votre métier face à l&apos;IA
+            Métiers menacés par l&apos;IA : 21 analyses tâche par tâche
           </h1>
           <p className="text-base text-[#1c1c17] leading-relaxed mb-4">
-            21 professions analysées avec méthode. Pas de catastrophisme, pas de déni : une lecture lucide de ce que l&apos;IA change réellement, tâche par tâche.
+            Quels métiers sont menacés par l&apos;IA ? D&apos;après les données de l&apos;OIT, d&apos;abord les postes administratifs et d&apos;exécution : employé administratif, aide-comptable, assistant RH. Mais exposé ne veut pas dire supprimé. 21 professions analysées avec méthode, sans catastrophisme ni déni : ce que l&apos;IA change réellement, tâche par tâche.
           </p>
           <p className="text-base text-[#6b6b6b] leading-relaxed mb-4">
             Les métiers sont rangés selon les catégories publiées par l&apos;Organisation internationale du Travail (OIT) en 2025, qui mesurent le potentiel technique de l&apos;IA générative sur les tâches de chaque profession. Ce potentiel ne dit ni quand ni si les entreprises s&apos;en serviront. La méthode est détaillée <a href="#methode" className="text-[#8a6a1c] underline underline-offset-2">plus bas</a>.
