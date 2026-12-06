@@ -25,6 +25,24 @@ const CATEGORY_MAP = {
 // dur sur /metiers/ — un article n'entre ici que si son contenu affiche
 // réellement une section FAQ correspondante.
 const ARTICLE_FAQS: Record<string, { q: string; a: string }[]> = {
+  'ia-facturation-heure-avocat': [
+    {
+      q: "L'IA va-t-elle faire disparaître la facturation à l'heure des avocats ?",
+      a: "Pas à court terme. En 2026, les taux horaires des grands cabinets américains ont progressé de 9,7 % et la part du temps facturé augmente, car l'IA absorbe d'abord du temps qui n'était pas facturé. La pression viendra des clients, quand ils exigeront de partager les gains de productivité.",
+    },
+    {
+      q: "Un avocat peut-il facturer au résultat en France ?",
+      a: "Pas exclusivement. L'article 10 de la loi du 31 décembre 1971 autorise l'honoraire de résultat uniquement en complément d'un honoraire au forfait ou au temps passé. Un honoraire fixé seulement en fonction du résultat judiciaire est interdit.",
+    },
+    {
+      q: "Un avocat doit-il mentionner l'IA dans sa convention d'honoraires ?",
+      a: "Depuis le 10 avril 2026, les modèles de conventions d'honoraires du CNB comportent une clause sur l'utilisation de l'IA. Le guide du CNB sur la déontologie et l'IA, adopté en 2026, consacre aussi une section à l'information du client sur l'usage de ces outils.",
+    },
+    {
+      q: "Le forfait est-il plus avantageux pour le client que le taux horaire ?",
+      a: "Tout dépend du montant du forfait. Avec l'IA, un forfait peut coûter moins cher au client qu'avant tout en rapportant davantage au cabinet par heure travaillée. Au temps passé, l'intégralité du gain de productivité revient au client.",
+    },
+  ],
   'ia-avocat-secret-professionnel-donnees-clients': [
     {
       q: "Un avocat a-t-il le droit d'utiliser ChatGPT ?",
