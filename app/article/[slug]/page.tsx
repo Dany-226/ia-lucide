@@ -25,6 +25,34 @@ const CATEGORY_MAP = {
 // dur sur /metiers/ — un article n'entre ici que si son contenu affiche
 // réellement une section FAQ correspondante.
 const ARTICLE_FAQS: Record<string, { q: string; a: string }[]> = {
+  'claude-for-legal-astra-for-law-avocat-plus': [
+    {
+      q: "Astra for Law fonctionne-t-il sur le droit français ?",
+      a: "Pas pour la recherche juridique. Son index couvre le droit américain, avec des sources du Royaume-Uni, d'Australie et du Canada, mais aucune source française ou européenne selon OpenAI. Les benchmarks publiés portent sur le droit américain.",
+    },
+    {
+      q: "Qu'est-ce qu'AVOCAT+ ?",
+      a: "AVOCAT+ est la plateforme d'IA juridique du Conseil national des barreaux, lancée le 23 octobre 2026 avec le Legal Data Space. Elle est hébergée en France et propose dix assistants spécialisés en droit français et près de 50 assistants métiers préconfigurés par des avocats. Le modèle utilisé et le prix ne sont pas précisés par le CNB.",
+    },
+    {
+      q: "Claude for Legal peut-il servir à un cabinet français ?",
+      a: "En partie. Ses outils, comme la vérification des citations, travaillent sur les sources que l'avocat fournit et peuvent donc s'appliquer au droit français. Sa recherche juridique repose sur Thomson Reuters, et Anthropic ne confirme pas d'hébergement européen des données.",
+    },
+  ],
+  'client-brouillon-chatgpt-avocat': [
+    {
+      q: "Un justiciable peut-il être sanctionné pour un recours rédigé avec ChatGPT ?",
+      a: "Pas pour l'usage de l'IA en tant que tel. Le juge administratif peut infliger une amende pour recours abusif, jusqu'à 10 000 €, quand la requête est manifestement infondée, répétitive ou s'appuie sur des références inventées. En 2026, des amendes de 200 € à 1 000 € ont été prononcées à Grenoble, Rennes et Nîmes contre des requêtes rédigées avec l'IA.",
+    },
+    {
+      q: "L'avocat peut-il facturer le temps passé à analyser le brouillon IA de son client ?",
+      a: "Oui, s'il s'agit d'une diligence prévue par la convention d'honoraires. La clause IA des modèles du CNB porte sur l'usage de l'IA par l'avocat ; l'analyse des documents apportés par le client peut être ajoutée à la description de la mission.",
+    },
+    {
+      q: "Combien de clients utilisent l'IA avant ou pendant leur dossier ?",
+      a: "Selon l'étude Viavoice pour le CNB (2025), 67 % des clients particuliers d'avocats utilisent l'IA générative et 48 % s'en servent dans un contexte juridique. 23 % des clients accompagnés par un avocat l'utilisent sur leur propre dossier.",
+    },
+  ],
   'ia-facturation-heure-avocat': [
     {
       q: "L'IA va-t-elle faire disparaître la facturation à l'heure des avocats ?",
