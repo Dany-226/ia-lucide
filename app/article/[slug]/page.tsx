@@ -59,7 +59,7 @@ const ARTICLE_FAQS: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: "Un outil d'IA français protège-t-il mieux les données ?",
-      a: "Pas forcément. Un éditeur sans implantation américaine échappe en principe au Cloud Act, mais ses offres individuelles peuvent entraîner leurs modèles sur vos échanges par défaut, comme chez Mistral, dont le contrat de sous-traitance autorise l'entraînement tant que le client ne l'a pas refusé. Le niveau de l'offre (personnelle ou professionnelle) compte davantage que la nationalité de l'éditeur.",
+      a: "Pas forcément. Un éditeur sans implantation américaine échappe en principe au Cloud Act, ce qui ne vaut pas automatiquement pour ses sous-traitants. Ses offres peuvent aussi entraîner leurs modèles sur vos échanges par défaut : chez Mistral, c'est le cas de toutes les offres sauf Enterprise, offre d'équipe comprise, et le contrat de sous-traitance autorise l'entraînement tant que le client ne l'a pas refusé. Le niveau de l'offre compte davantage que la nationalité de l'éditeur.",
     },
     {
       q: "Anonymiser un dossier avant de l'envoyer à une IA suffit-il ?",
