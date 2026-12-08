@@ -19,6 +19,7 @@ const CATEGORY_MAP = {
   outils:        { label: 'Outils',        href: '/outils/' },
   comprendre:    { label: 'Comprendre',    href: '/comprendre/' },
   'education-ia': { label: 'Éducation IA', href: '/education-ia/' },
+  invites:       { label: 'Invités',       href: '/invites/' },
 } as const;
 
 // FAQPage schema par article, sur le même modèle que le tableau FAQ codé en

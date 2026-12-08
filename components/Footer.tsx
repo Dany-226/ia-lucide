@@ -48,6 +48,7 @@ export default async function Footer() {
               {[
                 { label: 'Articles', href: '/#articles' },
                 { label: 'Métiers', href: '/metiers/' },
+                { label: 'Invités', href: '/invites/' },
                 { label: 'Ressources', href: '/ressources/' },
                 { label: 'À propos', href: '/about/' },
                 { label: 'Notre méthodologie', href: '/article/avis-ialucide-ia/' },

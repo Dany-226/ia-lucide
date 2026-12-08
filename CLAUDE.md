@@ -90,7 +90,10 @@ l'article. Conditions éditoriales : texte relu et ajusté par Daniel avant publ
 que le reste du site (sources primaires, prix HT datés, « la limite à connaître », style), aucune
 rémunération, un seul lien vers la publication invitée, pas de lien affilié. Un nouvel invité
 s'ajoute dans `GUEST_AUTHORS` avant publication, sinon `assertAuthor()` bloque le build. La page
-/about/ annonce cette règle.
+/about/ annonce cette règle. Depuis le 08/12/2026, un article invité porte `category: "invites"` : il
+apparaît dans la section /invites/ (menu, pied de page, sitemap, fil d'Ariane « Invités »), pas dans
+/outils/ ni /comprendre/. Premier article invité : `assistants-ia-cabinet-donnees-contrats`
+(Incroyable.ai, 08/12/2026), ouvert par une note de la rédaction en citation.
 
 Répartition au 03/11/2026 : 22 Daniel Rollin, 26 La rédaction ialucide (commit `62b1dc8`).
 
@@ -194,7 +197,7 @@ site_name, url, type et locale sur tout le site (constaté par l'audit Ahrefs du
   `updated` sinon `date`, author selon la règle de signature, publisher relié à l'Organization)
   + `BreadcrumbList`. Le `sameAs` du `Person` Daniel Rollin contient LinkedIn et le compte X
   (`x.com/daniel_rol22591`) ; le compte X ne va pas dans l'Organization.
-- Pages hubs (/metiers/, /outils/, /comprendre/, /education-ia/, /ressources/) :
+- Pages hubs (/metiers/, /outils/, /comprendre/, /education-ia/, /invites/, /ressources/) :
   `collectionPageJsonLd()` (CollectionPage + ItemList des éléments listés, URL absolues ; les
   liens d'affiliation sont remplacés par l'URL officielle de l'outil). Le FAQPage de /metiers/
   reste à part.

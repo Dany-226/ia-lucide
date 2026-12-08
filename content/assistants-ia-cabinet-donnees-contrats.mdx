@@ -1,0 +1,85 @@
+---
+title: "Assistants IA en cabinet : où vont les données et ce que les contrats ne disent pas"
+seo_title: "Assistants IA en cabinet : données, entraînement, Cloud Act"
+slug: "assistants-ia-cabinet-donnees-contrats"
+excerpt: "Quatre offres d'équipe comparées pour un cabinet : où vont les données, lesquelles servent à l'entraînement, et ce que les contrats ne disent pas."
+tag: "Stratégie IA"
+category: "invites"
+author: "Incroyable.ai (article invité)"
+read_time: "6"
+image_url: "/images/articles/assistants-ia-cabinet-donnees-contrats.webp"
+featured: false
+date: "2026-12-08"
+---
+
+> **Note de la rédaction.** Qu'on parle ou non de révolution, l'IA change déjà la façon de travailler dans la plupart des métiers qualifiés. ialucide a choisi d'en rendre compte métier par métier et tâche par tâche, sans annonce spectaculaire ni prophétie sur la fin du travail.
+>
+> Une seule rédaction ne voit pas tout ce qui bouge. Le site accueille donc des articles invités quand ils apportent un éclairage que nous n'avons pas, à condition d'en respecter les règles : sources primaires datées, prix hors taxes, une partie « la limite à connaître », aucun lien affilié. Les analyses restent celles de leurs auteurs.
+>
+> Ce premier article vient d'Incroyable.ai, newsletter hebdomadaire sur l'IA pour les professionnels. Il porte sur une question que tout cabinet soumis au secret professionnel doit trancher avant d'équiper son équipe : où vont les données confiées à un assistant IA. Nous l'avons relu et avons revu ses sources avec ses auteurs.
+
+---
+
+Un avocat, un architecte ou un gestionnaire de patrimoine qui colle un dossier dans un assistant IA fait une opération simple en apparence : il envoie du texte à un serveur. Pour un cabinet, la question n'est pas la qualité de la réponse. C'est de savoir où ce texte va, qui peut le lire et s'il sert ensuite à entraîner un modèle. Le secret professionnel est protégé par l'article 226-13 du Code pénal (un an d'emprisonnement et 15 000 € d'amende pour sa révélation).
+
+Ce texte compare quatre offres d'équipe vendues en France : ChatGPT Business, Claude Team, Microsoft 365 Copilot Business et Mistral Vibe Team (ex-Le Chat), appelée ensuite Mistral Team. Tout vient des pages publiques des éditeurs, relevées le 27 novembre 2026, sauf les points Mistral et Anthropic et le prix de Mistral Team, relus le 4 décembre 2026, et l'entraînement chez Mistral, relu le 7 décembre 2026. Nous n'avons signé aucun contrat et nous n'avons rien testé en situation : ce que dit un contrat signé peut différer de ce qu'affiche une page d'aide.
+
+## Ce que « français » veut dire
+
+Mistral est une société française. Sa page d'aide indique que les données sont hébergées par défaut dans l'Espace économique européen, et que l'utilisateur peut choisir explicitement un point d'accès américain, auquel cas le traitement a lieu aux États-Unis. La même page ajoute que, selon la fonction utilisée, des données peuvent être transférées temporairement hors de l'Union européenne, vers les lieux listés dans l'onglet « Sous-traitants » de son centre de confiance (help.mistral.ai, *Where do you store my data or my Organization's data*, relevé le 4/12/2026).
+
+Une entreprise française n'héberge donc pas forcément tout en Europe, et le détail se lit dans la liste de ses sous-traitants, pas dans sa nationalité.
+
+## Entraînement des modèles
+
+Données utilisées par défaut pour entraîner les modèles (relevé : 27/11/2026 pour OpenAI, Anthropic et Microsoft ; 7/12/2026 pour Mistral) :
+
+- ChatGPT Business : non
+- Claude Team : non
+- Copilot Business : non
+- Mistral Team : oui par défaut, désactivable par l'administrateur
+
+Pour ChatGPT Business, OpenAI écrit qu'elle n'utilise pas par défaut les données de ChatGPT Business, ni les requêtes et réponses, pour entraîner ou améliorer ses modèles (openai.com/fr-FR/business-data/, relevé le 27/11/2026).
+
+Pour les produits commerciaux d'Anthropic, dont Claude for Work, les entrées et sorties ne servent pas à l'entraînement par défaut. Exception : un retour envoyé par le bouton pouce haut ou bas fait stocker la conversation entière jusqu'à 5 ans, et elle peut servir à entraîner les modèles. Un propriétaire de l'espace Team ou Enterprise peut désactiver ce bouton, dans le réglage « Rate chats » (privacy.claude.com, *Is my data used for model training*, page datée du 18/08/2026, relevée le 4/12/2026).
+
+Pour Microsoft, les requêtes, réponses et données accessibles via Microsoft Graph ne servent pas à former les modèles de base (learn.microsoft.com, *Confidentialité de Microsoft 365 Copilot*, mise à jour du 05/11/2026, relevée le 27/11/2026).
+
+Pour Mistral, la page d'aide classe les offres Vibe Free, Pro, Teams et Student ensemble : entrées et sorties servent à l'entraînement par défaut, tant que l'utilisateur ne s'y oppose pas ; les clients Enterprise sont désactivés par défaut (help.mistral.ai, *Do you use my user data to train your models*, relevé le 7/12/2026). Sur l'offre Teams, les administrateurs peuvent désactiver cet usage pour toute l'organisation, dans le réglage « Allow your interactions to be used to train our models » (help.mistral.ai, *Can I opt out of my input or output data being used for training*, relevé le 7/12/2026). Un cabinet soumis au secret professionnel gagne à désactiver l'entraînement avant le premier usage. Attention : cette désactivation ne couvre pas les modèles Labs et Public Preview (help.mistral.ai, relevé le 7/12/2026). Enfin, un retour par pouce accompagné d'un commentaire peut faire entrer la conversation dans l'entraînement, quelle que soit l'offre (help.mistral.ai, même page, relevé le 4/12/2026).
+
+## Où les données sont stockées
+
+**OpenAI** : sa page liste des options de résidence des données au repos (dont l'Europe) pour les clients éligibles de ChatGPT Enterprise, Edu, Healthcare et de l'API. ChatGPT Business n'y figure pas (openai.com/fr-FR/business-data/, 27/11/2026). Cela ne prouve pas qu'une option n'existe pas, seulement qu'elle n'est pas affichée sur cette page.
+
+**Anthropic** : la page consacrée à l'emplacement des serveurs vise les produits comme Claude Enterprise et l'API. Elle indique que le trafic peut être acheminé vers des pays des États-Unis, d'Europe, d'Asie et d'Australie, et que « les données sont stockées aux États-Unis » (privacy.claude.com, page datée du 15/06/2026, relevée le 27/11/2026). Elle ne mentionne pas Claude Team.
+
+**Microsoft** : pour les clients de l'Union européenne, le trafic de Copilot reste dans la limite des données de l'UE. Les modèles d'Anthropic proposés dans Copilot, en tant que sous-traitant ultérieur, sont en revanche exclus de cette limite (learn.microsoft.com, page du 05/11/2026, relevée le 27/11/2026).
+
+## Le Cloud Act
+
+Le Cloud Act américain de 2018 permet aux autorités des États-Unis de demander des données à un fournisseur soumis à leur droit, y compris quand elles sont stockées hors du territoire (ressources du département de la Justice américain : justice.gov/criminal/cloud-act-resources). OpenAI, Anthropic et Microsoft sont des sociétés américaines.
+
+Mistral est française, mais la liste de ses 26 sous-traitants (centre de confiance, trust.mistral.ai/subprocessors, relevée le 4 décembre 2026) comprend des sociétés américaines, dont des fournisseurs d'infrastructure : le traitement dans l'Espace économique européen par une société soumise à un droit étranger se vérifie dans le DPA et selon la région d'hébergement retenue, avant signature. Aucune des pages d'éditeur citées ici ne mentionne le Cloud Act (recherche faite le 27/11/2026) : nous ne savons donc pas comment chacun l'aborde dans son contrat.
+
+## Prix, par poste
+
+- ChatGPT Business : 21 € par mois en facturation annuelle (taxe non précisée par la page), soit 252 € par an
+- Claude Team : 18 € HT par mois, soit 216 € HT par an
+- Copilot Business : 18,20 € HT par mois, soit 218,40 € HT par an
+- Mistral Team : 24,99 € HT par mois, soit 299,88 € HT par an
+
+Calcul de notre part à partir des prix affichés. ChatGPT Business : 21 € par mois en facturation annuelle, la page ne précise pas si la taxe est incluse (openai.com, 27/11/2026). Claude Team : 18 € HT par siège et par mois en facturation annuelle, 21,04 € HT au mois (claude.com/fr/pricing, 27/11/2026). Copilot Business : 18,20 € HT par utilisateur et par mois en paiement annuel, ramené à 15,60 € HT par une offre affichée le 27/11/2026, et s'ajoute à une licence Microsoft 365 (microsoft.com/fr-fr, 27/11/2026) ; certaines fonctions d'IA avancées sont facturées à l'usage. Mistral Team : 24,99 € HT par utilisateur et par mois, soit 29,99 € TTC, au tarif France en euros (mistral.ai/pricing, relevé le 4/12/2026) ; la page affiche un minimum de 60 € TTC par mois.
+
+## La limite à connaître
+
+Ce qu'un cabinet ne peut pas vérifier depuis l'extérieur tient en cinq points.
+
+- **Le contrat réellement signé.** Les pages d'aide décrivent des pratiques ; l'accord sur le traitement des données (DPA) engage l'éditeur. Nous n'en avons lu aucun.
+- **La liste des sous-traitants à la date de votre usage.** Elle change, et elle est à relire avant la signature, pas seulement après.
+- **Les réglages de l'administrateur** : la désactivation de l'entraînement chez Mistral, celle du bouton de retour chez Anthropic, les durées de conservation. Nous ne les avons pas comparés.
+- **Le sort des données saisies par un collaborateur sur un compte personnel** au lieu du compte d'équipe, dont les règles diffèrent.
+- **La compatibilité avec le secret de votre profession.** Aucune page d'éditeur ne se prononce sur le secret professionnel d'une profession réglementée ; la réponse relève de votre ordre ou de votre instance déontologique.
+
+Nous tenons un [comparatif mis à jour chaque mois](https://www.incroyable.ai/p/prix-abonnements-ia?utm_source=ialucide&utm_medium=article-invite&utm_campaign=E32), avec le détail des formules et des prix.
+
+*Incroyable.ai, newsletter hebdomadaire sur l'IA pour les professionnels.*

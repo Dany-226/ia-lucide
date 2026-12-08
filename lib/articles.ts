@@ -46,7 +46,7 @@ export interface Article {
   seo_title?: string;
   excerpt: string;
   tag: string;
-  category?: 'metiers' | 'outils' | 'comprendre' | 'entrepreneuriat' | 'education-ia';
+  category?: 'metiers' | 'outils' | 'comprendre' | 'entrepreneuriat' | 'education-ia' | 'invites';
   author: string;
   read_time: string;
   date: string;
