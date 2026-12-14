@@ -202,8 +202,16 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 0.9375rem;
   border: 1px solid #6b6b6b;
   margin: 2.5rem 0;
-  overflow-x: auto;
-  display: block;
+}
+
+/* Défilement horizontal sur mobile seulement. En display: block, le contenu du tableau
+   ne prend que la largeur de son texte et le cadre reste à 100 % : sur ordinateur, un
+   tableau de deux colonnes courtes laissait un grand vide encadré à droite (14/12/2026). */
+@media (max-width: 640px) {
+  .prose-ia table {
+    display: block;
+    overflow-x: auto;
+  }
 }
 
 .prose-ia thead {
