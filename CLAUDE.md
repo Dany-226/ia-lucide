@@ -377,6 +377,15 @@ Ces éléments signalent un texte généré par IA. Les éviter systématiquemen
 - Pas de conclusion qui résume ce qui vient d'être dit
 - Pas de phrase d'accroche générique en intro ("Dans un monde où l'IA...")
 - Pas de questions rhétoriques en fin de section
+- Pas d'annonce à la place du contenu (intertitre, ouverture ou excerpt qui promet une information au
+  lieu de la donner) : « Le chiffre qui compte : 14 sur 100 », « Un signal peu repris : … », « Le vrai
+  problème est ailleurs », « Ce que personne ne dit ». Écrire directement le fait : « 14 salariés sur
+  100 sans formation prévue » (règle ajoutée le 14/12/2026).
+- Pas de balancement « X, et ce qu'on ne peut pas » ni de contraste « X, pas Y » utilisé comme effet
+  de style : « Ce qu'on peut en tirer, et ce qu'on ne peut pas » devient « Ce qu'on peut en tirer, et
+  les limites » ; « le rythme est stable, pas en accélération » devient « le rythme reste stable ». Un
+  contraste reste permis quand il apporte une information nouvelle (deux chiffres qui s'opposent)
+  (règle ajoutée le 14/12/2026).
 
 ### Sources et chiffres
 - Aucun chiffre sans source vérifiable (« 3x plus vite », « 70 % de temps gagné » ont été retirés le
