@@ -657,3 +657,19 @@ délibéré, validé par `curl -IL` le 23/08/2026.
 - Meta description coupée en plein mot sur 19 articles : corrigé par `truncateAtWord()`.
 - Images, animation du hero, logo, contraste : voir sections « Images et couleurs » et « Performance ».
 
+
+## Session SEO — 15 décembre 2026 : retouches alignées sur l'export GSC 3 mois
+
+- `pennylane-avis-client-sci` : section « Et si vous gérez votre SCI sans cabinet ? » (forfaits relevés le
+  15/12, 2072/2065, cas où Premium est trop lourd) + `updated` (commit `6c9440e`), puis `seo_title`/excerpt
+  « trop lourd ? Avis et prix » (`c8f286a`). Point à vérifier auprès de Pennylane : la 2072 est-elle
+  accessible sans le forfait Premium ? Si oui, corriger le passage sur la petite SCI à l'IR.
+- `guide-ia-juristes-avocats-2026` : `seo_title` « Ordalie ou Harvey ? … » (requête « ordalie vs harvey » :
+  63 impressions, pos. 2,4, 0 clic) + excerpt (`c8f286a`).
+- `outils-ia-experts-comptables-2026` : `seo_title` « Dext, Pennylane, Indy : … » (`c8f286a`).
+- Règle des 4 semaines maintenue (choix de Daniel le 15/12) : ne pas retoucher ces title/excerpt avant le
+  bilan GSC du 12/01/2027 (comparaison 15/12 → 11/01 contre les 4 semaines précédentes).
+- Pages à fort volume mais mal positionnées (title sans effet à ces positions) : `choisir-llm-professionnel-comparatif`
+  (« llm entreprise », pos. ~31), `notaire-ia-etude-avant-signature` (« ia notaire », pos. ~70),
+  `cours-claude-anthropic-academy-bilan` (« formation claude anthropic », pos. ~40) : chantier contenu et
+  maillage interne, pas balises.
