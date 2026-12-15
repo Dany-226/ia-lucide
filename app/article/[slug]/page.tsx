@@ -26,6 +26,24 @@ const CATEGORY_MAP = {
 // dur sur /metiers/ — un article n'entre ici que si son contenu affiche
 // réellement une section FAQ correspondante.
 const ARTICLE_FAQS: Record<string, { q: string; a: string }[]> = {
+  'pennylane-avis-client-sci': [
+    {
+      q: "Pennylane est-il trop lourd pour une SCI ?",
+      a: "Avec un cabinet qui l'utilise, non : le gérant consulte ses comptes et dépose ses pièces. Seul, tout dépend du forfait. La déclaration annuelle passe par le forfait Premium, à 79 € HT par mois (relevé du 15/12/2026), ce qui pèse lourd pour une petite SCI à l'IR.",
+    },
+    {
+      q: "Pennylane gère-t-il la déclaration 2072 d'une SCI ?",
+      a: "Pennylane indique gérer la 2072 des SCI à l'IR et la 2065 des SCI à l'IS. Sur sa grille tarifaire, les déclarations fiscales en EDI figurent dans le forfait Premium.",
+    },
+    {
+      q: "Combien coûte Pennylane pour une SCI ?",
+      a: "Selon la grille relevée le 15/12/2026, de 7 € HT par mois (Starter) à 79 € HT par mois (Premium), pour un utilisateur, sans engagement, avec 15 jours d'essai. Les clôtures et les déclarations fiscales n'apparaissent que dans le Premium, soit 948 € HT par an.",
+    },
+    {
+      q: "Peut-on gérer une SCI à l'IS avec Pennylane sans expert-comptable ?",
+      a: "Le forfait Premium inclut les clôtures et les comptes annuels, mais Pennylane précise ne pas être un cabinet d'expertise comptable. Sans connaissances comptables, une SCI à l'IS gérée seule reste risquée. La comptabilité de ma propre SCI, à l'IS, est tenue par un cabinet.",
+    },
+  ],
   'ia-facturation-heure-avocat': [
     {
       q: "L'IA va-t-elle faire disparaître la facturation à l'heure des avocats ?",
