@@ -667,6 +667,10 @@ délibéré, validé par `curl -IL` le 23/08/2026.
 - `guide-ia-juristes-avocats-2026` : `seo_title` « Ordalie ou Harvey ? … » (requête « ordalie vs harvey » :
   63 impressions, pos. 2,4, 0 clic) + excerpt (`c8f286a`).
 - `outils-ia-experts-comptables-2026` : `seo_title` « Dext, Pennylane, Indy : … » (`c8f286a`).
+- Même jour, second lot sur `pennylane-avis-client-sci` : cas de la SCI de Daniel (à l'IS, comptabilité tenue par
+  son cabinet), CTA « Essayer Pennylane 15 jours » après la section sans cabinet, FAQ 4 questions + entrée
+  `ARTICLE_FAQS`, disclosure qui distingue l'expérience vécue (client d'un cabinet) de la section fondée sur la
+  grille tarifaire ; lien entrant depuis `legalplace-creation-societe-2026`. Mesuré avec le reste au bilan du 12/01.
 - Règle des 4 semaines maintenue (choix de Daniel le 15/12) : ne pas retoucher ces title/excerpt avant le
   bilan GSC du 12/01/2027 (comparaison 15/12 → 11/01 contre les 4 semaines précédentes).
 - Pages à fort volume mais mal positionnées (title sans effet à ces positions) : `choisir-llm-professionnel-comparatif`
