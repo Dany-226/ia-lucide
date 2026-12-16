@@ -26,6 +26,24 @@ const CATEGORY_MAP = {
 // dur sur /metiers/ — un article n'entre ici que si son contenu affiche
 // réellement une section FAQ correspondante.
 const ARTICLE_FAQS: Record<string, { q: string; a: string }[]> = {
+  'ia-chomage-etude-suisse-2026': [
+    {
+      q: "L'IA fait-elle augmenter le chômage ?",
+      a: "En Suisse, oui, selon cette étude fondée sur le registre complet de l'assurance chômage. Entre fin 2022 et fin 2026, le chômage a augmenté de 44 % de plus dans les métiers les plus exposés que dans les moins exposés. Les auteurs attribuent à l'IA générative entre 0,8 et 1,2 point de chômage, soit plus de la moitié de la hausse observée.",
+    },
+    {
+      q: "Quels métiers sont les plus touchés par le chômage lié à l'IA ?",
+      a: "Les métiers dont une grande part des tâches peut être faite par un modèle de langage : développeurs (chômage presque quadruplé en Suisse), professionnels du marketing, ingénieurs mécaniciens, employés de saisie, auteurs, journalistes, traducteurs. L'effet reste important une fois les métiers du numérique retirés du calcul.",
+    },
+    {
+      q: "Les jeunes sont-ils les premiers concernés ?",
+      a: "Pas en Suisse. L'effet est le même chez les 18-34 ans et les 35-49 ans, plus faible après 50 ans. Il est plus fort chez les salariés expérimentés que chez les débutants, et deux fois plus élevé chez les diplômés de l'université que dans l'ensemble de la population.",
+    },
+    {
+      q: "Ces résultats s'appliquent-ils à la France ?",
+      a: "Pas directement. La France utilise moins l'IA au travail et protège davantage contre le licenciement. Selon les auteurs eux-mêmes, une protection plus forte déplace l'effet vers moins d'embauches et des périodes de chômage plus longues, ce que l'étude de la Banque de France observe déjà chez les jeunes recrues.",
+    },
+  ],
   'pennylane-avis-client-sci': [
     {
       q: "Pennylane est-il trop lourd pour une SCI ?",
